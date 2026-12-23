@@ -1,6 +1,6 @@
 # Medical Insurance Charges — Statistical Analysis & Dashboard
 
-**Live App:** [Medical Insurance Charges Dashboard](https://arham-shah-ds-202618004-ds602-lab04-app-ybxwmo.streamlit.app/)
+**Live App:** [Medical Insurance Charges Dashboard](https://medical-insurance-cost-analysis-9n8y6kdcjsjzrk7bddurmg.streamlit.app/)
 
 M.Sc. Data Science (Sem 1) — Lab 4: Applied Statistical Modeling & Interactive Web Dashboard.
 This project applies hypothesis testing and OLS regression to the Medical Insurance Costs dataset, then exposes the full analysis through an interactive Streamlit dashboard.
@@ -27,8 +27,8 @@ This project applies hypothesis testing and OLS regression to the Medical Insura
 
 **1. Clone the repository**
 ```bash
-git clone https://github.com/Arham-Shah-DS/202618004_DS602_Lab04.git
-cd 202618004_DS602_Lab04
+git clone https://github.com/Arham-Shah-DS/Medical-Insurance-Cost-Analysis.git
+cd Medical-Insurance-Cost-Analysis
 ```
 
 **2. Install dependencies**
@@ -64,8 +64,8 @@ This opens the dashboard at `http://localhost:8501`.
 Descriptive statistics (mean, median, std, IQR, skewness, kurtosis) were computed for `age`, `bmi`, `children`, and `charges`. `charges` shows strong right-skew, consistent with a small subset of high-cost claims (largely driven by smoking status).
 
 ### Hypothesis Test 1 — Smoker vs. Non-Smoker Charges
-- **H0:** Mean charges is equal across smoker groups.
-- **H1:** Mean charges differs across smoker groups.
+- **H0:** Charges have the same distribution for smokers and non-smokers.
+- **H1:** The distributions of charges differ between smokers and non-smokers.
 - **Normality (Shapiro-Wilk):** non-smokers p = 1.4459e-28, smokers p = 3.6250e-09 — both groups fail normality.
 - **Equal variance (Levene's test):** p = 1.5593e-66 — variances are not equal.
 - **Test used:** Mann-Whitney U test (chosen since neither group is normally distributed)
